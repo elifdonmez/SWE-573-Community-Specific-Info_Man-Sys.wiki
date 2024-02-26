@@ -3,15 +3,15 @@ The purpose of the interview is to understand the need and define the terms to b
 
 # Questions 
 ## Initial Questions
-- [x] What defines a community, and what can be considered a sub-community? /n
+- [x] What defines a community, and what can be considered a sub-community?\n
 _People that sharing same interest_
-- [x] How would you characterize a well-functioning community? /n
+- [x] How would you characterize a well-functioning community?\n
 _People are respectfull, routine update, live engagement_
-- [x] In the current context, how do communities share information? /n
+- [x] In the current context, how do communities share information?\n
 _In platforms like reddit or via social media applications like twitter_
-- [x] What types of content are typically shared within communities? /n
+- [x] What types of content are typically shared within communities?\n
 _Text, media_
-- [x] How would you categorize the different user types within the system? /n
+- [x] How would you categorize the different user types within the system?\n
 _Creator, User, Moderator_
 - [ ] What accessibility considerations should be taken into account?
 
@@ -33,10 +33,10 @@ _Moderators should _
 
 ## Detailed Questions
 - [ ] Should the system support voice channels for communication?
-- [ x ] Would suggesting similar communities to users based on their selection enhance the user experience?
+- [x] Would suggesting similar communities to users based on their selection enhance the user experience?
 _yes, suggested communities and people_
 - [ ] Besides communities, is there a need for additional category support, such as hashtags?
-- [ x ] Should there be a feature for pinning messages within a community?
+- [x] Should there be a feature for pinning messages within a community?
 _Like discord, yes_
 - [ ] Are there specific gamification elements you would consider integrating to enhance user engagement?
 - [ ] How can the system effectively balance personalization with privacy concerns?
