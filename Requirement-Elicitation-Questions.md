@@ -3,21 +3,29 @@ The purpose of the interview is to understand the need and define the terms to b
 
 # Questions 
 ## Initial Questions
-- [ ] What defines a community, and what can be considered a sub-community?
-- [ ] How would you characterize a well-functioning community?
-- [ ] In the current context, how do communities share information?
-- [ ] What types of content are typically shared within communities?
-- [ ] How would you categorize the different user types within the system?
+- [ x ] What defines a community, and what can be considered a sub-community?
+_People that sharing same interest_
+- [ x ] How would you characterize a well-functioning community?
+_People are respectfull, routine update, live engagement_
+- [ x ] In the current context, how do communities share information?
+_In platforms like reddit or via social media applications like twitter_
+- [ x ] What types of content are typically shared within communities?
+_Text, media_
+- [ x ] How would you categorize the different user types within the system?
+_Creator, User, Moderator_
 - [ ] What accessibility considerations should be taken into account?
 
 ## Deeper Questions
 - [ ] What rules govern the creation of communities?
 - [ ] What information is essential to acquire from a new user?
 - [ ] Should there be community-based criteria for joining a community?
-- [ ] Are community-based rules necessary for sharing content within a community?
-- [ ] Is there a need for assigning points to shared content within a community?
+- [ x ] Are community-based rules necessary for sharing content within a community?
+_Yes, rules can be vary from communities to communities_
+- [ x ] Is there a need for assigning points to shared content within a community?
+_Yes there can be upvotes and downvotes, also users can react with emojis_
 - [ ] Is content validation a necessary feature?
-- [ ] Is there a need for misuse detection, and should there be a designated system for reporting inappropriate content or behavior?
+- [ x ] Is there a need for misuse detection, and should there be a designated system for reporting inappropriate content or behavior?
+_Moderators should _
 - [ ] Should the system track questions asked in a community, including whether they are answered or expired?
 - [ ] Should communities have public, private, or restricted access?
 - [ ] Is there a need for a main page listing all the content a user is engaged with?
@@ -25,8 +33,10 @@ The purpose of the interview is to understand the need and define the terms to b
 
 ## Detailed Questions
 - [ ] Should the system support voice channels for communication?
-- [ ] Would suggesting similar communities to users based on their selection enhance the user experience?
+- [ x ] Would suggesting similar communities to users based on their selection enhance the user experience?
+_yes, suggested communities and people_
 - [ ] Besides communities, is there a need for additional category support, such as hashtags?
-- [ ] Should there be a feature for pinning messages within a community?
+- [ x ] Should there be a feature for pinning messages within a community?
+_Like discord, yes_
 - [ ] Are there specific gamification elements you would consider integrating to enhance user engagement?
 - [ ] How can the system effectively balance personalization with privacy concerns?
