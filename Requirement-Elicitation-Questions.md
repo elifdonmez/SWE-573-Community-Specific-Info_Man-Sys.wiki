@@ -3,7 +3,7 @@ The purpose of the interview is to understand the need and define the terms to b
 
 # Questions 
 ## Initial Questions
-- [x] What defines a community, and what can be considered a sub-community?\n
+- [x] What defines a community, and what can be considered a sub-community?<br>
 _People that sharing same interest_
 - [x] How would you characterize a well-functioning community?\n
 _People are respectfull, routine update, live engagement_
