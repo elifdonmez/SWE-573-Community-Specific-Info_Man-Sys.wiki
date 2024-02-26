@@ -3,15 +3,15 @@ The purpose of the interview is to understand the need and define the terms to b
 
 # Questions 
 ## Initial Questions
-- [x] What defines a community, and what can be considered a sub-community?/n
+- [x] What defines a community, and what can be considered a sub-community? /n
 _People that sharing same interest_
-- [x] How would you characterize a well-functioning community?/n
+- [x] How would you characterize a well-functioning community? /n
 _People are respectfull, routine update, live engagement_
-- [x] In the current context, how do communities share information?/n
+- [x] In the current context, how do communities share information? /n
 _In platforms like reddit or via social media applications like twitter_
-- [x] What types of content are typically shared within communities?/n
+- [x] What types of content are typically shared within communities? /n
 _Text, media_
-- [x] How would you categorize the different user types within the system?/n
+- [x] How would you categorize the different user types within the system? /n
 _Creator, User, Moderator_
 - [ ] What accessibility considerations should be taken into account?
 
@@ -19,12 +19,12 @@ _Creator, User, Moderator_
 - [ ] What rules govern the creation of communities?
 - [ ] What information is essential to acquire from a new user?
 - [ ] Should there be community-based criteria for joining a community?
-- [ x ] Are community-based rules necessary for sharing content within a community?
+- [x] Are community-based rules necessary for sharing content within a community?/n
 _Yes, rules can be vary from communities to communities_
-- [ x ] Is there a need for assigning points to shared content within a community?
+- [x] Is there a need for assigning points to shared content within a community?/n
 _Yes there can be upvotes and downvotes, also users can react with emojis_
 - [ ] Is content validation a necessary feature?
-- [ x ] Is there a need for misuse detection, and should there be a designated system for reporting inappropriate content or behavior?
+- [x] Is there a need for misuse detection, and should there be a designated system for reporting inappropriate content or behavior?/n
 _Moderators should _
 - [ ] Should the system track questions asked in a community, including whether they are answered or expired?
 - [ ] Should communities have public, private, or restricted access?
