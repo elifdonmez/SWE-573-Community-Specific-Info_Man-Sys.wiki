@@ -3,15 +3,15 @@ The purpose of the interview is to understand the need and define the terms to b
 
 # Questions 
 ## Initial Questions
-- [ x ] What defines a community, and what can be considered a sub-community?
+- [x] What defines a community, and what can be considered a sub-community?/n
 _People that sharing same interest_
-- [ x ] How would you characterize a well-functioning community?
+- [x] How would you characterize a well-functioning community?/n
 _People are respectfull, routine update, live engagement_
-- [ x ] In the current context, how do communities share information?
+- [x] In the current context, how do communities share information?/n
 _In platforms like reddit or via social media applications like twitter_
-- [ x ] What types of content are typically shared within communities?
+- [x] What types of content are typically shared within communities?/n
 _Text, media_
-- [ x ] How would you categorize the different user types within the system?
+- [x] How would you categorize the different user types within the system?/n
 _Creator, User, Moderator_
 - [ ] What accessibility considerations should be taken into account?
 
