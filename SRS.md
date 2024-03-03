@@ -58,61 +58,84 @@ A user can create a private community and invite other users. A user can join a 
 ### 1. User Registration:
 
 **Description:** Users should be able to sign up for the system. <br>
-**Requirement:** The system shall provide a user registration feature. <br>
-**Acceptance Criteria:** A user can successfully register by providing a valid email address and password.
+**Requirement:** The new user shall sign up with a valid email address and password. <br>
+**Requirement:** The new user shall see and accept KVKK rules. <br>
+**Requirement:** The new user shall see an invalid credentials message if he/she attempts to sign up with invalid credentials. <br>
+
 
 ### 2. User Login:
 
 **Description:** Registered users must be able to log in to the system. <br>
-**Requirement:** The system shall include a login functionality. <br>
-**Acceptance Criteria:** A registered user can access the system by entering their email address and password.
+**Requirement:** The user shall log in with a valid email address and password. <br>
+**Requirement:** The user shall see an invalid credentials message if he/she attempts to log in with invalid credentials. <br>
+
 
 ### 3. Content Creation:
 
 **Description:** Users should be able to create text-based or media-type content within enrolled communities. <br>
-**Requirement:** The system shall allow users to create and submit content. <br>
-**Acceptance Criteria:** A user can successfully create and submit content within a community.
+**Requirement:** A user shall share text-based content when he/she is enrolled in a community. <br>
+**Requirement:** A user shall share video-based content when he/she is enrolled in a community. <br>
+**Requirement:** A user shall share image-based content when he/she is enrolled in a community. <br>
 
 ### 4. Content Management:
 
 **Description:** Users must have the ability to manage their content. <br>
-**Requirement:** The system shall provide features for users to view, vote on, and delete their content. <br>
-**Acceptance Criteria:** A user can view, vote on, and delete their submitted content.
+**Requirement:** The user shall see the content of a community when he/she enrolls in it. <br>
+**Requirement:** The user shall vote a content in a community when he/she enrolls in it. <br>
+**Requirement:** The user shall react to content with emojis in a community when he/she enrolls in it. <br>
 
 ### 5. Community Creation:
 
-**Description:** Users should be able to create new public communities with custom rules. <br>
-**Requirement:** The system shall include a feature for users to create public communities. <br>
-**Acceptance Criteria:** A user can successfully create a public community with specified rules.
+**Description:** Users should be able to create new communities with custom rules. <br>
+**Requirement:** A user shall create a community. <br>
+**Requirement:** A community creator shall create custom community rules. <br>
+
 ### 6. Community Management:
 
 **Description:** Each community should have a creator, and that role should be manageable. <br>
-**Requirement:** The system shall allow the community creator to delegate roles and select moderators. <br>
+**Requirement:** The community creator shall delegate the creator role to another user. <br>
+**Requirement:** The community creator shall select moderators. <br>
+**Requirement:** The community creator and moderators shall report appropriate content. <br>
 **Acceptance Criteria:** The community creator can successfully delegate roles and assign moderators.
+
 ### 7. Following People:
 
 **Description:** Users should be able to follow other users on the platform. <br>
-**Requirement:** The system shall include a feature for users to follow others. <br>
-**Acceptance Criteria:** A user can successfully follow another user.
+**Requirement:** The user shall follow other users. <br>
+**Requirement:** The user shall see the activities of other followed users. <br>
+
 
 ### 8. Enrollment in Communities:
 
 **Description:** Users must be able to enroll in public communities.<br>
-**Requirement:** The system shall provide a feature for users to join public communities. <br>
-**Acceptance Criteria:** A user can successfully join a public community.
+**Requirement:** A user shall enroll in a public community. <br>
+**Requirement:** A user shall see the custom rules of a community. <br>
+**Requirement:** A user shall see activities when he/she is enrolled in a community. <br>
+**Requirement:** A user shall quit a community. <br>
+**Requirement:** A user shall vote a content in an enrolled community. <br>
 
 ### 9. Private Communities:
 
-**Description:** Users should be able to create private communities and invite others.<br>
-**Requirement:** The system shall include a feature for users to create private communities and send invitations.<br>
-**Acceptance Criteria:** A user can successfully create a private community and invite others.
+**Description:** Users should be able to create private communities.<br>
+**Requirement:** The user shall create private communities. <br>
+**Requirement:** The creator of a private community shall invite other users to private communities. <br>
+**Requirement:** A user shall receive an invitation when he/she is invited into a private community. <br>
+**Requirement:** A user shall have access to the private community when he/she accepts the private community invitation. <br>
+**Requirement:** A user shall reject a private community invitation. <br>
+**Requirement:** A private community shall be visible to only participated or invited users. <br>
 
 ### 10. Suggestions:
 
 **Description:** The system should suggest similar and popular communities and people.<br>
-**Requirement:** The system shall provide suggestions based on user participation.<br>
-**Acceptance Criteria:** Users receive accurate and relevant suggestions for communities and people.
+**Requirement:** The system shall provide suggested people based on user participation.<br>
+**Requirement:** The system shall provide suggested communities based on user participation.<br>
 
 ## Attributes
+* The system must ensure the secure storage and protection of user data, following Personal Data Protection Authority laws.
+* Content within private communities must only be accessible to community members, ensuring strict privacy measures.
+* The system must comply with relevant data protection laws and regulations.
+* Active and efficient monitoring tools must be in place for both community moderators and creators to ensure content adherence to community rules.
+* The system should be compatible with common web browsers to ensure accessibility across various platforms.
+
 ## References
 > IEEE Guide for Software Requirements Specifications," in IEEE Std 830-1984 , vol., no., pp.1-26, 10 Feb. 1984, doi: 10.1109/IEEESTD.1984.119205. keywords: {Software engineering;System analysis and design;software;requirements;specifications},
