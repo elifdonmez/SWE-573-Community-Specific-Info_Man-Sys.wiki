@@ -1,8 +1,13 @@
 # Software Requirements Specification
 ## Introduction
 ### Purpose
+This document describes the software requirements for the community-specific information management system. The community-specific information management system is a web applications that have different communities. Users can create the content of communities to share information or organize an event by themselves and in this way, people who share the same interests can communicate with each other. 
+
 ### Scope
+The project aims to build a web platform where people can communicate through routine updates or live engagements in a respectful way. Users can share text-based content or media like videos, gifs, or photographs. There are three different user roles; creator, moderator and user. Those roles will be defined in the [[definitions section|Definitions]
+
 ### Definitions
+
 ## General Descriptions
 ### Perspective
 ### Functions
