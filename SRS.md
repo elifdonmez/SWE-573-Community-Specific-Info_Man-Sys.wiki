@@ -21,6 +21,13 @@ The project aims to build a web platform where people can communicate through ro
 * References can be found in the last chapter.
 
 ## General Descriptions
+The system-to-be is a web application where any user after signing up can create a new community or join into existing ones. Community creators are responsible for managing the shared content in that community by reviewing user inputs or defining rules, as default. Creators can delegate that task to another user or can carry out that management with moderators that he/she chooses.  <br>
+
+Communities can be public or private depending on the creator of the community's choice. <br> 
+
+A registered user can create or join communities or follow other people on the platform. <br>
+
+A user, after signing in, sees the new updates in the communities he/she participated on the main page. Besides tracking the updates in the enrolled communities, the platform suggests similar communities based on the current ones. The platform also suggests similar people who share the same interests based on their community participation.
 ### Perspective
 ### Functions
 ### Constraints
