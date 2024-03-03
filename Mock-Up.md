@@ -1,9 +1,9 @@
-# Registiration Page
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/153044e7-d0d1-4218-befe-d393a9dbd2d7)
+# Registration Page
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/38954869-ea5e-4180-b2c0-a4179c2bf30e)
 # Login Page
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/df0db193-51d6-4049-b064-d6b5f07e037b)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/fd00abda-0884-4ae9-9ac4-4a3b97a0acfd)
 # Main Page
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/8ae34180-c6c5-4ce1-a3d0-e049393a66b2)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/d2685ce7-e09f-41b0-a522-1d9304bb173d)
 # Community Page
 ## User View
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/b71fb7f4-5b57-400d-baf3-5e48c865b1d8)
