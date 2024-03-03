@@ -121,7 +121,7 @@ A user can create a private community and invite other users. A user can join a 
 **Requirement:** A user shall see the custom rules of a community. <br>
 **Requirement:** A user shall see activities when he/she is enrolled in a community. <br>
 **Requirement:** A user shall quit a community. <br>
-**Requirement:** A user shall vote a content in an enrolled community. <br>
+**Requirement:** A user shall vote for content in an enrolled community. <br>
 
 ### 10. Private Communities:
 
