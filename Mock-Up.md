@@ -17,7 +17,7 @@
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/003eca86-4fa2-42fe-abc7-693a276c12a7)
 # Modules
 ## Create Content
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/ce3054a4-19ee-4abf-921f-f762d1e45237)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/bf6a9fe2-8ef7-45b5-be15-411a7bc4535c)
 ## Edit Content
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/f4736c4c-9638-41f0-b9b0-a701343c73e8)
 ## Create Community
