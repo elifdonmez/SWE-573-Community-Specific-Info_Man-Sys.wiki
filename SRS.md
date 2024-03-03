@@ -28,7 +28,9 @@ Communities can be public or private depending on the creator of the community's
 A registered user can create or join communities or follow other people on the platform. <br>
 
 A user, after signing in, sees the new updates in the communities he/she participated on the main page. Besides tracking the updates in the enrolled communities, the platform suggests similar communities based on the current ones. The platform also suggests similar people who share the same interests based on their community participation.
-### Perspective
+### Feature Perspective
+After the user signs up to the platform he/she can see the public communities on the main page that he/she can join.
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/bf2d2f08-850f-49b9-b094-c34ac8a2b8a8)
 ### Functions
 ### Constraints
 ### Assumptions & Dependencies
