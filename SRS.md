@@ -69,28 +69,37 @@ A user can create a private community and invite other users. A user can join a 
 **Requirement:** The user shall log in with a valid email address and password. <br>
 **Requirement:** The user shall see an invalid credentials message if he/she attempts to log in with invalid credentials. <br>
 
+### 3. Main Page:
 
-### 3. Content Creation:
+**Description:** Registered users must be able to see the activities of communities and following users on the main page. <br>
+**Requirement:** The user shall see activities of enrolled communities. <br>
+**Requirement:** The user shall see the activities of the following users. <br>
+**Requirement:** The user shall search for other users by their name. <br>
+**Requirement:** The user shall search for other users by advanced search methods. <br>
+**Requirement:** The user shall search for communities by their name. <br>
+**Requirement:** The user shall search for communities by advanced search methods. <br>
+
+### 4. Content Creation:
 
 **Description:** Users should be able to create text-based or media-type content within enrolled communities. <br>
 **Requirement:** A user shall share text-based content when he/she is enrolled in a community. <br>
 **Requirement:** A user shall share video-based content when he/she is enrolled in a community. <br>
 **Requirement:** A user shall share image-based content when he/she is enrolled in a community. <br>
 
-### 4. Content Management:
+### 5. Content Management:
 
 **Description:** Users must have the ability to manage their content. <br>
 **Requirement:** The user shall see the content of a community when he/she enrolls in it. <br>
 **Requirement:** The user shall vote a content in a community when he/she enrolls in it. <br>
 **Requirement:** The user shall react to content with emojis in a community when he/she enrolls in it. <br>
 
-### 5. Community Creation:
+### 6. Community Creation:
 
 **Description:** Users should be able to create new communities with custom rules. <br>
 **Requirement:** A user shall create a community. <br>
 **Requirement:** A community creator shall create custom community rules. <br>
 
-### 6. Community Management:
+### 7. Community Management:
 
 **Description:** Each community should have a creator, and that role should be manageable. <br>
 **Requirement:** The community creator shall delegate the creator role to another user. <br>
@@ -98,14 +107,14 @@ A user can create a private community and invite other users. A user can join a 
 **Requirement:** The community creator and moderators shall report appropriate content. <br>
 **Acceptance Criteria:** The community creator can successfully delegate roles and assign moderators.
 
-### 7. Following People:
+### 8. Following People:
 
 **Description:** Users should be able to follow other users on the platform. <br>
 **Requirement:** The user shall follow other users. <br>
 **Requirement:** The user shall see the activities of other followed users. <br>
 
 
-### 8. Enrollment in Communities:
+### 9. Enrollment in Communities:
 
 **Description:** Users must be able to enroll in public communities.<br>
 **Requirement:** A user shall enroll in a public community. <br>
@@ -114,7 +123,7 @@ A user can create a private community and invite other users. A user can join a 
 **Requirement:** A user shall quit a community. <br>
 **Requirement:** A user shall vote a content in an enrolled community. <br>
 
-### 9. Private Communities:
+### 10. Private Communities:
 
 **Description:** Users should be able to create private communities.<br>
 **Requirement:** The user shall create private communities. <br>
@@ -124,7 +133,7 @@ A user can create a private community and invite other users. A user can join a 
 **Requirement:** A user shall reject a private community invitation. <br>
 **Requirement:** A private community shall be visible to only participated or invited users. <br>
 
-### 10. Suggestions:
+### 11. Suggestions:
 
 **Description:** The system should suggest similar and popular communities and people.<br>
 **Requirement:** The system shall provide suggested people based on user participation.<br>
