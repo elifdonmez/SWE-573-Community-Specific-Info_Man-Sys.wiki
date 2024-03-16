@@ -63,9 +63,9 @@ A user can create a private community and invite other users. A user can join a 
 
 ### Constraints
 **User Privacy:** The user data must be protected securely. <br>
-**Content Protection for Private Communities:** Content in the private communities must be only available for the community members. 
-**Community Protection:** A user cannot post into a community as a visitor.
-**Template Protection:** A user cannot post into a community without filling in mandatory fields in the selected post template.
+**Content Protection for Private Communities:** Content in the private communities must be only available for the community members. <br>
+**Community Protection:** A user cannot post into a community as a visitor. <br>
+**Template Protection:** A user cannot post into a community without filling in mandatory fields in the selected post template.  <br>
 
 ### Assumptions & Dependencies
 * The system is in line with the Personal Data Protection Authority laws.
