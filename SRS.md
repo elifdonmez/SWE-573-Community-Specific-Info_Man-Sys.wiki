@@ -168,7 +168,7 @@ A user can create a private community and invite other users. A user can join a 
 ### 6. Community Creation:
 
 **Description:** Users should be able to create new communities with custom rules. <br>
-#### High-Level Requirements
+#### High-Level Requirements
 **6.1. Requirement:** A user shall create a community. <br>
 **6.2. Requirement:** A community creator shall create custom community rules. <br>
 **6.3. Requirement:** A community creator shall create post templates with mandatory and non-mandatory fields. <br>
@@ -210,7 +210,7 @@ A user can create a private community and invite other users. A user can join a 
 ### 8. Following People:
 
 **Description:** Users should be able to follow other users on the platform. <br>
-#### High-Level Requirements
+#### High-Level Requirements
 **8.1. Requirement:** The user shall follow other users. <br>
 **8.2. Requirement:** The user shall see the activities of other followed users. <br>
 #### Detailed Requirements of Following People (FP)
@@ -222,7 +222,7 @@ A user can create a private community and invite other users. A user can join a 
 ### 9. Enrollment in Communities:
 
 **Description:** Users must be able to enroll in public communities.<br>
-#### High-Level Requirements
+#### High-Level Requirements
 **9.1. Requirement:** A user shall enroll in a public community. <br>
 **9.2. Requirement:** A user shall see the custom rules of a community. <br>
 **9.3. Requirement:** A user shall see activities when he/she is enrolled in a community. <br>
@@ -235,7 +235,7 @@ A user can create a private community and invite other users. A user can join a 
 ### 10. Private Communities:
 
 **Description:** Users should be able to create private communities.<br>
-#### High-Level Requirements
+#### High-Level Requirements
 **10.2. Requirement:** The creator of a private community shall invite other users to private communities. <br>
 **10.3. Requirement:** A user shall receive an invitation when he/she is invited into a private community. <br>
 **10.4. Requirement:** A user shall have access to the private community when he/she accepts the private community invitation. <br>
@@ -252,7 +252,7 @@ A user can create a private community and invite other users. A user can join a 
 ### 11. Suggestions:
 
 **Description:** The system should suggest similar and popular communities and people.<br>
-#### High-Level Requirements
+#### High-Level Requirements
 **11.1. Requirement:** The system shall provide suggested people based on user participation.<br>
 **11.2. Requirement:** The system shall provide suggested communities based on user participation.<br>
 #### Detailed Requirements of Suggestions (PC)
@@ -262,6 +262,25 @@ A user can create a private community and invite other users. A user can join a 
 - **PC.4.** When users are on the main page, they shall navigate to that user profile page by clicking on a user name in the suggested users on the left side under the suggested users header.
 - **PC.5.** The system shall list 5 suggested communities as 3 randomly selected communities in 10 most popular communities and 2 randomly selected 20 least popular communities.
 - **PC.6.** The system shall list 10 suggested users as 7 randomly selected users in the 100 most popular people and 3 randomly selected users of 1000 least popular users.
+
+### 12. User Profiles:
+
+**Description:** The users can create public profile pages.<br>
+#### High-Level Requirements
+**12.1. Requirement:** The user shall create a profile by providing a bio, photo, and title.<br>
+**12.2. Requirement:** The user shall edit a profile. <br>
+
+#### Detailed Requirements of User Profiles (UP)
+- **UP.1.** When users are on the main page, they shall navigate to the profile page by clicking on their user name on the right top.
+- **UP.2.** When users are on the profile page, they shall define a short bio by using English letters and numbers.
+- **UP.3.** When users are on the profile page, and define a bio, if they enter text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out and the frame of the bio field is highlighted with red.
+- **UP.2.** When users are on the profile page, they shall define a title by using English letters and numbers.
+- **UP.3.** When users are on the profile page, and define a title, if they enter text that has anything else than English letters or numbers in the community rules field, the save button shall remain unclickable and greyed out and the frame of the title field is highlighted with red.
+- **UP.4.** When users are on the profile page, they shall upload a profile picture in PNG format from the local computer by clicking on the upload button and selecting an image. 
+- **UP.5.** When users are on the profile page, they shall update their profile by changing their bio, title, and profile pictures and clicking on the save button.
+- **UP.6.** When users are on the profile page, they shall save their profile by clicking on the save button.
+- **UP.6.** When users click on the save button on the profile page, the profile is saved message is displayed.
+
 
 ## Attributes
 * The system must ensure the secure storage and protection of user data, following Personal Data Protection Authority laws.
