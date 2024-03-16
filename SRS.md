@@ -191,7 +191,7 @@ A user can create a private community and invite other users. A user can join a 
 ### 7. Community Management:
 
 **Description:** Each community should have a creator, and that role should be manageable. <br>
-#### High-Level Requirements
+#### High-Level Requirements
 **7.1. Requirement:** The community creator shall delegate the creator role to another user. <br>
 **7.2. Requirement:** The community creator shall select moderators. <br>
 **7.3. Requirement:** The community creator and moderators shall report appropriate content. <br>
