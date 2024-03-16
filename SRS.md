@@ -13,6 +13,10 @@ The project aims to build a web platform where people can communicate through ro
 **Moderator:** A user assigned by the creator and responsible for the content in a community. <br>
 **User:** A user that uses the platform. <br>
 **Template:** A certain form of a post. It might contain mandatory and/or non-mandatory fields. <br>
+**Profile:** Users can create a page for represents their information. <br>
+**Standard Search:** Keyword-based search among communities or users. <br>
+**Advanced Search:** Based on the template search. For example, to search posts in a specific community that has an image field. <br>
+**Template:** A frame that is defined by the community creator to provide a structure to community members for creating posts. <br>
 
 ### Document Overview
 
@@ -22,13 +26,13 @@ The project aims to build a web platform where people can communicate through ro
 * References can be found in the last chapter.
 
 ## General Descriptions
-The system-to-be is a web application where any user after signing up can create a new community or join into existing ones. Community creators are responsible for managing the shared content in that community by reviewing user inputs or defining rules, as default. They define certain templates that can be shared in that community. Creators can delegate that task to another user or can carry out that management with moderators that he/she chooses.  <br>
+The system-to-be is a web application where any user after signing up can create a new community, explore them, or join into existing ones. Community creators are responsible for managing the shared content in that community by reviewing user inputs and defining post structures or defining rules, as default. Creators can delegate that task to another user or can carry out that management with moderators that he/she chooses.  <br>
 
 Communities can be public or private depending on the creator of the community's choice. <br> 
 
-A registered user can create or join communities or follow other people on the platform. <br>
+A registered user can create, visit or join communities or follow other people on the platform. <br>
 
-A user, after signing in, sees the new updates in the communities he/she participated on the main page. Besides tracking the updates in the enrolled communities, the platform suggests similar communities based on the current ones. The platform also suggests similar people who share the same interests based on their community participation.
+Any user, after signing in, sees the new updates in the communities he/she participated on the main page. Besides tracking the updates in the enrolled communities, the platform suggests similar communities based on the current ones. The platform also suggests similar people who share the same interests based on their community participation.
 
 ### Product Perspective
 After the user signs up to the platform he/she can see the public communities on the main page that he/she can join.
@@ -51,12 +55,22 @@ A user can create a private community and invite other users. A user can join a 
 * **Enrollment in communities:** Users can enroll in public communities.
 * **Private communities:** Users can create private communities and send invitations to other users.
 * **Suggestions:** The platform suggests similar and popular communities and people based on the enrolled communities of the user. 
+* **Commenting on posts:** The community members can add comments under posts.
+* **Visiting communities:** A user can visit a community and see posts and comments without joining into it.
+* **Standard Search:** A user can search other users, posts, and communities with keywords.
+* **Advanced Search:** A user can search posts that have specific template fields. 
+* **Profile Management:** A user can create a profile by providing personal information like, a username, short bio, photograph, and title(profession).
+
 ### Constraints
 **User Privacy:** The user data must be protected securely. <br>
 **Content Protection for Private Communities:** Content in the private communities must be only available for the community members. 
+**Community Protection:** A user cannot post into a community as a visitor.
+**Template Protection:** A user cannot post into a community without filling in mandatory fields in the selected post template.
+
 ### Assumptions & Dependencies
 * The system is in line with the Personal Data Protection Authority laws.
 * Moderators and creators monitor communities actively and efficiently. 
+
 ## Functional Requirements
 ### 1. User Registration:
 
@@ -64,7 +78,6 @@ A user can create a private community and invite other users. A user can join a 
 **1.1. Requirement:** The new user shall sign up with a valid email address and password. <br>
 **1.2. Requirement:** The new user shall see and accept KVKK rules. <br>
 **1.3. Requirement:** The new user shall see an invalid credentials message if he/she attempts to sign up with invalid credentials. <br>
-
 
 ### 2. User Login:
 
@@ -75,7 +88,7 @@ A user can create a private community and invite other users. A user can join a 
 ### 3. Main Page:
 
 **3.1. Description:** Registered users must be able to see the activities of communities and following users on the main page. <br>
-**3.2. Requirement:** The user shall see activities of enrolled communities. <br>
+**3.2. Requirement:** The user shall see activities of all public communities. <br>
 **3.3. Requirement:** The user shall see the activities of the following users. <br>
 **3.4. Requirement:** The user shall search for other users by their name. <br>
 **3.5. Requirement:** The user shall search for other users by advanced search methods. <br>
@@ -95,6 +108,7 @@ A user can create a private community and invite other users. A user can join a 
 **5.1. Requirement:** The user shall see the content of a community when he/she enrolls in it. <br>
 **5.2. Requirement:** The user shall vote for content in a community when he/she enrolls in it. <br>
 **5.3. Requirement:** The user shall react to content with emojis in a community when he/she enrolls in it. <br>
+**5.3. Requirement:** The enrolled user shall comment on posts in that community. <br>
 
 ### 6. Community Creation:
 
@@ -140,6 +154,7 @@ A user can create a private community and invite other users. A user can join a 
 **Description:** The system should suggest similar and popular communities and people.<br>
 **11.1. Requirement:** The system shall provide suggested people based on user participation.<br>
 **11.2. Requirement:** The system shall provide suggested communities based on user participation.<br>
+
 
 ## Attributes
 * The system must ensure the secure storage and protection of user data, following Personal Data Protection Authority laws.
