@@ -41,6 +41,8 @@ A registered user can sign in to the platform. The platform displays the suggest
 The user creates content in the communities he/she enrolled in or votes for the content shared by other users in those communities. <br>
 The user can create a new community. He/she can carry out the creator role by himself/herself in that community or he/she can assign a new creator and moderators. 
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/45968c26-7ace-4009-aa7a-0caf2adde2bc)
+A signed-in user can see profiles of their own, or other users. They can search for communities and posts, visit communities or left comments to posts in the communities they participated. 
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/bbc6595a-aa1d-48a7-ae4d-658a77962a12)
 A user can create a private community and invite other users. A user can join a private community only via an invitation.
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/60df7e47-8777-4f71-a48f-ebab09b6f72c)
 ### Product Functions
