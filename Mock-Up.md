@@ -3,18 +3,19 @@
 # Login Page
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/fd00abda-0884-4ae9-9ac4-4a3b97a0acfd)
 # Main Page
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/d2685ce7-e09f-41b0-a522-1d9304bb173d)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/35b3fdc5-ff64-4551-8cbb-35e6fe202440)
 # Community Page
 ## User View
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/b71fb7f4-5b57-400d-baf3-5e48c865b1d8)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/e9e8aa08-6d3d-48ef-a831-541b6b85a171)
+## Visiter View
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/d94a72e9-c04f-4b6c-9316-dc8421d07d1b)
 ## Moderator View
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/7d355e6d-525d-4c04-96fa-2c131df98120)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/6807896e-7011-431d-b77e-8980747baa4a)
 ## Creator View 
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/c020db99-23fd-44c4-a686-ef54fb46eaee)
 ### Public Community 
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/699a9d08-20ae-4efd-9df4-994535765912)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/d9447a25-a27a-4af3-aa15-b6d127636293)
 ### Private Community 
-![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/ce83e2f4-f278-4b7c-9508-d0c1506b1975)
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/d1f2b456-5396-44fa-8f61-39548aaf2d3f)
 # Modules
 ## Create Content
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/a7d47e8e-a189-4a4d-903f-db60c53b691d)
@@ -24,5 +25,14 @@
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/df7b462a-f33d-4bd0-81ad-10a5bb4410c3)
 ## Create Post Template
 ![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/9a01645d-ed06-4dad-9fbd-e5ef1e348df8)
+## Edit Profile
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/42a5c43c-3089-4e45-b1a8-d253fdc6632f)
+## Search
+### Standard Search
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/cd3ff1da-6eb0-41d2-8cf8-2a819353652d)
+### Advanced Search
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/6f8b50cd-3be6-4ad2-9036-9d8042610229)
+
+
 
 
