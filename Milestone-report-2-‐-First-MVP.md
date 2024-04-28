@@ -7,7 +7,13 @@ _**Description:** First MVP with basic features; login, registration, user profi
 # Milestone Insight
 
 In this milestone, the scope is to provide the basic functionality of the application. <br>
-Milestone link: [First MVP](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/milestone/12?closed=1)
+**Milestone link:** [First MVP](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/milestone/12?closed=1)
+**Application Link:** https://comm-image-5ptp2bxnra-oe.a.run.app/
+
+# Database Diagram
+The database is built in MySQL database with MySQL Workbench. ER diagram is below.
+
+![image](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/assets/16427033/882428a7-192f-40f1-85df-391a5e530027)
 
 # Achivements
 
