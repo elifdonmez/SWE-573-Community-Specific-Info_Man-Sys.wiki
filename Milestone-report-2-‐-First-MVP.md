@@ -7,7 +7,7 @@ _**Description:** First MVP with basic features; login, registration, user profi
 # Milestone Insight
 
 In this milestone, the scope is to provide the basic functionality of the application. <br>
-**Milestone link:** [First MVP](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/milestone/12?closed=1)
+**Milestone link:** [First MVP](https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/milestone/12?closed=1) <br>
 **Application Link:** https://comm-image-5ptp2bxnra-oe.a.run.app/
 
 # Database Diagram
