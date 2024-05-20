@@ -10,3 +10,4 @@
 |Deployment URL|  http://34.32.59.24:8000/ |
 |SRS|https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/wiki/SRS|
 |Mock Up Designs|https://github.com/elifdonmez/SWE-573-Community-Specific-Info_Man-Sys/wiki/Mock-Up|
+|Video Demostration of the Project|https://youtu.be/rByZi47f0RE|
