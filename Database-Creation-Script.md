@@ -1,307 +1,195 @@
-SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0;
-SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0;
-SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION';
+CREATE DATABASE  IF NOT EXISTS `comm-db` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
+USE `comm-db`;
+-- MySQL dump 10.13  Distrib 8.0.36, for macos14 (x86_64)
+--
+-- Host: 34.32.59.24    Database: comm-db
+-- ------------------------------------------------------
+-- Server version	8.3.0
 
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
-CREATE SCHEMA IF NOT EXISTS `comm-db` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci ;
-USE `comm-db` ;
+--
+-- Table structure for table `comments`
+--
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`auth_group` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `name` VARCHAR(150) NOT NULL,
+DROP TABLE IF EXISTS `comments`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `comments` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `commenter_email` varchar(255) DEFAULT NULL,
+  `comment_content` varchar(255) DEFAULT NULL,
+  `post_id` int DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `name` (`name` ASC) VISIBLE)
-ENGINE = InnoDB
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  KEY `commenter_email` (`commenter_email`),
+  KEY `post_id` (`post_id`),
+  CONSTRAINT `comments_ibfk_1` FOREIGN KEY (`commenter_email`) REFERENCES `users` (`email`),
+  CONSTRAINT `comments_ibfk_2` FOREIGN KEY (`post_id`) REFERENCES `posts` (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
+--
+-- Table structure for table `communities`
+--
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`django_content_type` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `app_label` VARCHAR(100) NOT NULL,
-  `model` VARCHAR(100) NOT NULL,
+DROP TABLE IF EXISTS `communities`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `communities` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `name` varchar(500) NOT NULL,
+  `description` varchar(1000) NOT NULL,
+  `privacy` tinyint(1) NOT NULL,
+  `rules` varchar(5000) DEFAULT NULL,
+  `creator` varchar(200) DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `django_content_type_app_label_model_76bd3d3b_uniq` (`app_label` ASC, `model` ASC) VISIBLE)
-ENGINE = InnoDB
-AUTO_INCREMENT = 11
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  UNIQUE KEY `email` (`name`),
+  KEY `fk_creator` (`creator`),
+  CONSTRAINT `fk_creator` FOREIGN KEY (`creator`) REFERENCES `users` (`email`)
+) ENGINE=InnoDB AUTO_INCREMENT=115 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
+--
+-- Table structure for table `post_templates`
+--
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`auth_permission` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `name` VARCHAR(255) NOT NULL,
-  `content_type_id` INT NOT NULL,
-  `codename` VARCHAR(100) NOT NULL,
+DROP TABLE IF EXISTS `post_templates`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `post_templates` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `template_name` varchar(255) NOT NULL,
+  `community_id` int NOT NULL,
+  `fields` varchar(255) NOT NULL,
+  `is_active` tinyint(1) NOT NULL DEFAULT '1',
+  `created_at` datetime DEFAULT CURRENT_TIMESTAMP,
+  `updated_at` datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `auth_permission_content_type_id_codename_01ab375a_uniq` (`content_type_id` ASC, `codename` ASC) VISIBLE,
-  CONSTRAINT `auth_permission_content_type_id_2f476e4b_fk_django_co`
-    FOREIGN KEY (`content_type_id`)
-    REFERENCES `comm-db`.`django_content_type` (`id`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 41
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  KEY `community_id` (`community_id`)
+) ENGINE=InnoDB AUTO_INCREMENT=92 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`auth_group_permissions` (
-  `id` BIGINT NOT NULL AUTO_INCREMENT,
-  `group_id` INT NOT NULL,
-  `permission_id` INT NOT NULL,
+--
+-- Table structure for table `posts`
+--
+
+DROP TABLE IF EXISTS `posts`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `posts` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `community_name` varchar(255) DEFAULT NULL,
+  `submitter_name` varchar(255) DEFAULT NULL,
+  `number_of_upvotes` int DEFAULT '0',
+  `number_of_downvotes` int DEFAULT '0',
+  `number_of_smiles` int DEFAULT '0',
+  `number_of_hearts` int DEFAULT '0',
+  `number_of_sadfaces` int DEFAULT '0',
+  `header` varchar(255) DEFAULT NULL,
+  `description` text,
+  `creation_date` datetime DEFAULT CURRENT_TIMESTAMP,
+  `image_url` varchar(255) DEFAULT NULL,
+  `video_url` varchar(255) DEFAULT NULL,
+  `geolocation` varchar(255) DEFAULT NULL,
+  `date_time_field` datetime DEFAULT NULL,
+  `audio_url` varchar(255) DEFAULT NULL,
+  `template_id` int DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `auth_group_permissions_group_id_permission_id_0cd325b0_uniq` (`group_id` ASC, `permission_id` ASC) VISIBLE,
-  INDEX `auth_group_permissio_permission_id_84c5c92e_fk_auth_perm` (`permission_id` ASC) VISIBLE,
-  CONSTRAINT `auth_group_permissio_permission_id_84c5c92e_fk_auth_perm`
-    FOREIGN KEY (`permission_id`)
-    REFERENCES `comm-db`.`auth_permission` (`id`),
-  CONSTRAINT `auth_group_permissions_group_id_b120cbf9_fk_auth_group_id`
-    FOREIGN KEY (`group_id`)
-    REFERENCES `comm-db`.`auth_group` (`id`))
-ENGINE = InnoDB
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  KEY `fk_creator` (`submitter_name`),
+  KEY `fk_communitiy_name` (`community_name`)
+) ENGINE=InnoDB AUTO_INCREMENT=223 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
+--
+-- Table structure for table `user_communities`
+--
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`auth_user` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `password` VARCHAR(128) NOT NULL,
-  `last_login` DATETIME(6) NULL DEFAULT NULL,
-  `is_superuser` TINYINT(1) NOT NULL,
-  `username` VARCHAR(150) NOT NULL,
-  `first_name` VARCHAR(150) NOT NULL,
-  `last_name` VARCHAR(150) NOT NULL,
-  `email` VARCHAR(254) NOT NULL,
-  `is_staff` TINYINT(1) NOT NULL,
-  `is_active` TINYINT(1) NOT NULL,
-  `date_joined` DATETIME(6) NOT NULL,
+DROP TABLE IF EXISTS `user_communities`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `user_communities` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `username` varchar(600) NOT NULL,
+  `community_name` varchar(600) NOT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `username` (`username` ASC) VISIBLE)
-ENGINE = InnoDB
-AUTO_INCREMENT = 32
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  KEY `fk_user_communities_username` (`username`),
+  KEY `fk_user_communities_community_name` (`community_name`),
+  CONSTRAINT `fk_user_communities_username` FOREIGN KEY (`username`) REFERENCES `users` (`email`)
+) ENGINE=InnoDB AUTO_INCREMENT=83 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
+--
+-- Table structure for table `user_followers`
+--
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`auth_user_groups` (
-  `id` BIGINT NOT NULL AUTO_INCREMENT,
-  `user_id` INT NOT NULL,
-  `group_id` INT NOT NULL,
+DROP TABLE IF EXISTS `user_followers`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `user_followers` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `username` varchar(255) DEFAULT NULL,
+  `follower_username` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `auth_user_groups_user_id_group_id_94350c0c_uniq` (`user_id` ASC, `group_id` ASC) VISIBLE,
-  INDEX `auth_user_groups_group_id_97559544_fk_auth_group_id` (`group_id` ASC) VISIBLE,
-  CONSTRAINT `auth_user_groups_group_id_97559544_fk_auth_group_id`
-    FOREIGN KEY (`group_id`)
-    REFERENCES `comm-db`.`auth_group` (`id`),
-  CONSTRAINT `auth_user_groups_user_id_6a12ed8b_fk_auth_user_id`
-    FOREIGN KEY (`user_id`)
-    REFERENCES `comm-db`.`auth_user` (`id`))
-ENGINE = InnoDB
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  KEY `fk_user_followers_username` (`username`),
+  KEY `fk_user_followers_follower_username` (`follower_username`),
+  CONSTRAINT `fk_user_followers_follower_username` FOREIGN KEY (`follower_username`) REFERENCES `users` (`email`),
+  CONSTRAINT `fk_user_followers_username` FOREIGN KEY (`username`) REFERENCES `users` (`email`)
+) ENGINE=InnoDB AUTO_INCREMENT=91 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
+--
+-- Table structure for table `user_profile`
+--
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`auth_user_user_permissions` (
-  `id` BIGINT NOT NULL AUTO_INCREMENT,
-  `user_id` INT NOT NULL,
-  `permission_id` INT NOT NULL,
+DROP TABLE IF EXISTS `user_profile`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `user_profile` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `email` varchar(255) DEFAULT NULL,
+  `bio` text,
+  `photo` blob,
+  `title` varchar(255) DEFAULT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `auth_user_user_permissions_user_id_permission_id_14a6b632_uniq` (`user_id` ASC, `permission_id` ASC) VISIBLE,
-  INDEX `auth_user_user_permi_permission_id_1fbb5f2c_fk_auth_perm` (`permission_id` ASC) VISIBLE,
-  CONSTRAINT `auth_user_user_permi_permission_id_1fbb5f2c_fk_auth_perm`
-    FOREIGN KEY (`permission_id`)
-    REFERENCES `comm-db`.`auth_permission` (`id`),
-  CONSTRAINT `auth_user_user_permissions_user_id_a95ead1b_fk_auth_user_id`
-    FOREIGN KEY (`user_id`)
-    REFERENCES `comm-db`.`auth_user` (`id`))
-ENGINE = InnoDB
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  UNIQUE KEY `email` (`email`),
+  UNIQUE KEY `email_2` (`email`),
+  CONSTRAINT `fk_email` FOREIGN KEY (`email`) REFERENCES `users` (`email`),
+  CONSTRAINT `fk_user_profile_email` FOREIGN KEY (`email`) REFERENCES `users` (`email`)
+) ENGINE=InnoDB AUTO_INCREMENT=41 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
+--
+-- Table structure for table `users`
+--
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`users` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `email` VARCHAR(255) NOT NULL,
-  `password` VARCHAR(255) NOT NULL,
+DROP TABLE IF EXISTS `users`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `users` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `email` varchar(255) NOT NULL,
+  `password` varchar(255) NOT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE INDEX `email` (`email` ASC) VISIBLE)
-ENGINE = InnoDB
-AUTO_INCREMENT = 57
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
+  UNIQUE KEY `email` (`email`)
+) ENGINE=InnoDB AUTO_INCREMENT=64 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
-CREATE TABLE IF NOT EXISTS `comm-db`.`communities` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `name` VARCHAR(500) NOT NULL,
-  `description` VARCHAR(1000) NOT NULL,
-  `privacy` TINYINT(1) NOT NULL,
-  `rules` VARCHAR(5000) NULL DEFAULT NULL,
-  `creator` VARCHAR(200) NULL DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE INDEX `email` (`name` ASC) VISIBLE,
-  INDEX `fk_creator_email` (`creator` ASC) VISIBLE,
-  CONSTRAINT `fk_creator_email`
-    FOREIGN KEY (`creator`)
-    REFERENCES `comm-db`.`users` (`email`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 84
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`posts` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `community_name` VARCHAR(255) NULL DEFAULT NULL,
-  `submitter_name` VARCHAR(255) NULL DEFAULT NULL,
-  `number_of_upvotes` INT NULL DEFAULT '0',
-  `number_of_downvotes` INT NULL DEFAULT '0',
-  `number_of_smiles` INT NULL DEFAULT '0',
-  `number_of_hearts` INT NULL DEFAULT '0',
-  `number_of_sadfaces` INT NULL DEFAULT '0',
-  `header` VARCHAR(255) NULL DEFAULT NULL,
-  `description` TEXT NULL DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  INDEX `fk_creator` (`submitter_name` ASC) VISIBLE,
-  INDEX `fk_communitiy_name` (`community_name` ASC) VISIBLE,
-  CONSTRAINT `fk_communitiy_name`
-    FOREIGN KEY (`community_name`)
-    REFERENCES `comm-db`.`communities` (`name`),
-  CONSTRAINT `fk_creator`
-    FOREIGN KEY (`submitter_name`)
-    REFERENCES `comm-db`.`users` (`email`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 57
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`comments` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `commenter_email` VARCHAR(255) NULL DEFAULT NULL,
-  `comment_content` VARCHAR(255) NULL DEFAULT NULL,
-  `post_id` INT NULL DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  INDEX `commenter_email` (`commenter_email` ASC) VISIBLE,
-  INDEX `post_id` (`post_id` ASC) VISIBLE,
-  CONSTRAINT `comments_ibfk_1`
-    FOREIGN KEY (`commenter_email`)
-    REFERENCES `comm-db`.`users` (`email`),
-  CONSTRAINT `comments_ibfk_2`
-    FOREIGN KEY (`post_id`)
-    REFERENCES `comm-db`.`posts` (`id`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 15
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`django_admin_log` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `action_time` DATETIME(6) NOT NULL,
-  `object_id` LONGTEXT NULL DEFAULT NULL,
-  `object_repr` VARCHAR(200) NOT NULL,
-  `action_flag` SMALLINT UNSIGNED NOT NULL,
-  `change_message` LONGTEXT NOT NULL,
-  `content_type_id` INT NULL DEFAULT NULL,
-  `user_id` INT NOT NULL,
-  PRIMARY KEY (`id`),
-  INDEX `django_admin_log_content_type_id_c4bce8eb_fk_django_co` (`content_type_id` ASC) VISIBLE,
-  INDEX `django_admin_log_user_id_c564eba6_fk_auth_user_id` (`user_id` ASC) VISIBLE,
-  CONSTRAINT `django_admin_log_content_type_id_c4bce8eb_fk_django_co`
-    FOREIGN KEY (`content_type_id`)
-    REFERENCES `comm-db`.`django_content_type` (`id`),
-  CONSTRAINT `django_admin_log_user_id_c564eba6_fk_auth_user_id`
-    FOREIGN KEY (`user_id`)
-    REFERENCES `comm-db`.`auth_user` (`id`))
-ENGINE = InnoDB
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`django_migrations` (
-  `id` BIGINT NOT NULL AUTO_INCREMENT,
-  `app` VARCHAR(255) NOT NULL,
-  `name` VARCHAR(255) NOT NULL,
-  `applied` DATETIME(6) NOT NULL,
-  PRIMARY KEY (`id`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 19
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`django_session` (
-  `session_key` VARCHAR(40) NOT NULL,
-  `session_data` LONGTEXT NOT NULL,
-  `expire_date` DATETIME(6) NOT NULL,
-  PRIMARY KEY (`session_key`),
-  INDEX `django_session_expire_date_a5c62663` (`expire_date` ASC) VISIBLE)
-ENGINE = InnoDB
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`user_communities` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `username` VARCHAR(600) NOT NULL,
-  `community_name` VARCHAR(600) NOT NULL,
-  PRIMARY KEY (`id`),
-  INDEX `fk_user_communities_username` (`username` ASC) VISIBLE,
-  INDEX `fk_user_communities_community_name` (`community_name` ASC) VISIBLE,
-  CONSTRAINT `fk_user_communities_community_name`
-    FOREIGN KEY (`community_name`)
-    REFERENCES `comm-db`.`communities` (`name`),
-  CONSTRAINT `fk_user_communities_username`
-    FOREIGN KEY (`username`)
-    REFERENCES `comm-db`.`users` (`email`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 55
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`user_followers` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `username` VARCHAR(255) NULL DEFAULT NULL,
-  `follower_username` VARCHAR(255) NULL DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  INDEX `fk_user_followers_username` (`username` ASC) VISIBLE,
-  INDEX `fk_user_followers_follower_username` (`follower_username` ASC) VISIBLE,
-  CONSTRAINT `fk_user_followers_follower_username`
-    FOREIGN KEY (`follower_username`)
-    REFERENCES `comm-db`.`users` (`email`),
-  CONSTRAINT `fk_user_followers_username`
-    FOREIGN KEY (`username`)
-    REFERENCES `comm-db`.`users` (`email`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 70
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-CREATE TABLE IF NOT EXISTS `comm-db`.`user_profile` (
-  `id` INT NOT NULL AUTO_INCREMENT,
-  `email` VARCHAR(255) NULL DEFAULT NULL,
-  `bio` TEXT NULL DEFAULT NULL,
-  `photo` BLOB NULL DEFAULT NULL,
-  `title` VARCHAR(255) NULL DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  UNIQUE INDEX `email` (`email` ASC) VISIBLE,
-  UNIQUE INDEX `email_2` (`email` ASC) VISIBLE,
-  CONSTRAINT `fk_email`
-    FOREIGN KEY (`email`)
-    REFERENCES `comm-db`.`users` (`email`),
-  CONSTRAINT `fk_user_profile_email`
-    FOREIGN KEY (`email`)
-    REFERENCES `comm-db`.`users` (`email`),
-  CONSTRAINT `user_profile_ibfk_1`
-    FOREIGN KEY (`email`)
-    REFERENCES `comm-db`.`Users` (`email`))
-ENGINE = InnoDB
-AUTO_INCREMENT = 32
-DEFAULT CHARACTER SET = utf8mb4
-COLLATE = utf8mb4_0900_ai_ci;
-
-
-SET SQL_MODE=@OLD_SQL_MODE;
-SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
-SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
+-- Dump completed on 2024-05-19 16:17:18
